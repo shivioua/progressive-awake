@@ -33,7 +33,7 @@ Genres: **#Progressive Breaks**
 - 42:39 Approximate - Broken Heart (Twenty Three (SRB) 'Mending' Remix)
 - 48:21 Klangberg - Over (Extended Mix)
 
-All tracks (except of intro) are available to buy on <a href="http://beatport.com" target="_blank">Beatport</a>.  
+All tracks are available to buy on <a href="http://beatport.com" target="_blank">Beatport</a>.  
 Enjoy 🎶  
 
 ----
